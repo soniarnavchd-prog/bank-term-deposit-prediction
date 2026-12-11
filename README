@@ -1,0 +1,56 @@
+# Bank Term Deposit Prediction — Decision Tree vs. Bagging
+
+## Project Overview
+A Machine Learning classification project that predicts whether a bank customer will subscribe to a term deposit.
+
+The project explores customer behavior and compares a single Decision Tree Classifier against an Ensemble Bagging Classifier.
+
+## Dataset
+- Records: 45,211
+- Features: Customer demographics, account information and previous campaign history.
+- Target: `y` (Yes/No subscription).
+
+## Technologies Used
+- Python
+- Pandas & NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Project Workflow
+1. Data exploration and preprocessing.
+2. Missing value and feature analysis.
+3. Exploratory Data Analysis (EDA).
+4. Categorical feature encoding using OneHotEncoder.
+5. Train-test split with stratification.
+6. Decision Tree implementation.
+7. Bagging Classifier with 100 estimators.
+8. Model evaluation and comparison.
+
+## Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Decision Tree | 84.23% |
+| Bagging Classifier | 89.32% |
+
+## Key Findings
+- Bagging improved overall accuracy by 5.09 percentage points.
+- The Bagging model achieved better overall performance.
+- Minority-class recall remained a challenge.
+- Previous campaign outcomes showed useful patterns in customer subscription behavior.
+
+## Key Learning
+This project demonstrates how Ensemble Learning can improve model performance while highlighting why accuracy alone is not enough to evaluate a classification model.
+
+## How to Run
+1. Clone this repository.
+2. Install the required libraries.
+3. Download and place `bank-full.csv` in the project directory.
+4. Open `bagging_ensemble.ipynb` in Jupyter Notebook.
+5. Run the notebook cells.
+
+## Future Improvements
+- Experiment with class imbalance handling.
+- Tune the classification threshold.
+- Compare additional ensemble methods such as Random Forest.
